@@ -1,0 +1,15 @@
+{
+  "name": "SafeKenny",
+  "symbol": "SAFEKENNY",
+  "description": "Experimental community token created for development and testing on Solana Devnet.",
+  "image": "https:https://glittery-taffy-8c6700.netlify.app/safekenny.png
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https:https://glittery-taffy-8c6700.netlify.app/safekenny.png
+        "type": "image/png"
+      }
+    ]
+  }
+}
