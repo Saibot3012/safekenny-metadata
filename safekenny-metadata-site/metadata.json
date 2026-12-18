@@ -2,12 +2,12 @@
   "name": "SafeKenny",
   "symbol": "SAFEKENNY",
   "description": "Experimental community token created for development and testing on Solana Devnet.",
-  "image": "https://raw.githubusercontent.com/Saibot3012/safekenny-metadata/main/safekenny.png",
+  "image":https://saibot3012.github.io/safekenny-metadata/safekenny-metadata-site/safekenny.png,
   "properties": {
     "category": "image",
     "files": [
       {
-        "uri": "https://raw.githubusercontent.com/Saibot3012/safekenny-metadata/main/safekenny.png",
+        "uri": https://saibot3012.github.io/safekenny-metadata/safekenny-metadata-site/safekenny.png
         "type": "image/png"
       }
     ]
